@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+- 🔭 I’m currently working on learning Git
+- 🌱 I’m currently learning via [Learn to Cloud](https://learntocloud.guide)
+- 👯 I’m looking to collaborate on like minded people who's starting as well
+- 🤔 I’m looking for help with pratice
+- 💬 Ask me about goals
+- 📫 How to reach me: My Github page
